@@ -1,114 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 - Page Not Found</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: white;
-      overflow: hidden;
-    }
-    .container {
-      text-align: center;
-      padding: 40px;
-      background: rgba(255, 255, 255, 0.1);
-      border-radius: 20px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-      animation: slideIn 0.5s ease-out;
-    }
-    h1 {
-      font-size: 150px;
-      color: #fff;
-      text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
-      margin-bottom: 20px;
-      animation: bounce 2s infinite;
-    }
-    h2 {
-      font-size: 2em;
-      margin-bottom: 20px;
-    }
-    p {
-      font-size: 1.2em;
-      margin: 15px 0;
-      line-height: 1.6;
-    }
-    .suggestions {
-      margin: 30px 0;
-      text-align: left;
-      display: inline-block;
-    }
-    .suggestions li {
-      margin: 10px 0;
-      font-size: 1.1em;
-    }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 15px 40px;
-      background: white;
-      color: #f5576c;
-      text-decoration: none;
-      border-radius: 30px;
-      font-weight: bold;
-      font-size: 1.1em;
-      transition: all 0.3s ease;
-    }
-    a:hover {
-      transform: scale(1.1);
-      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
-    }
-    .emoji {
-      font-size: 80px;
-      display: block;
-      margin-bottom: 20px;
-      animation: spin 3s ease-in-out infinite;
-    }
-    @keyframes bounce {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-20px); }
-    }
-    @keyframes slideIn {
-      from { opacity: 0; transform: scale(0.8); }
-      to { opacity: 1; transform: scale(1); }
-    }
-    @keyframes spin {
-      0%, 100% { transform: rotate(0deg); }
-      25% { transform: rotate(-10deg); }
-      75% { transform: rotate(10deg); }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Lost in the Cosmos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1e293b; /* Dark Slate Background */
+            color: #f1f5f9; /* Light text */
+        }
+        .animate-pulse-slow {
+            animation: pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+    </style>
 </head>
-<body>
-  <div class="container">
-    <span class="emoji">🔍</span>
-    <h1>404</h1>
-    <h2>Oops! Page Not Found</h2>
-    <p>The page you're looking for seems to have vanished into thin air!</p>
-    
-    <div class="suggestions">
-      <p><strong>Here's what you can do:</strong></p>
-      <ul>
-        <li>✅ Check the URL for typos</li>
-        <li>✅ Go back to the home page</li>
-        <li>✅ Contact us if you think this is an error</li>
-      </ul>
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Creative 404 Container -->
+    <div class="bg-slate-800 shadow-2xl rounded-xl p-10 max-w-lg w-full text-center border-t-8 border-yellow-400">
+        <div class="text-8xl mb-4 text-yellow-400 animate-pulse-slow">
+            404
+        </div>
+        <h1 class="text-4xl font-extrabold text-white mb-4">
+            Destination Unknown
+        </h1>
+        <p class="text-slate-400 mb-6">
+            It looks like the link you followed traveled a bit too far. We couldn't find the file you were looking for on this GitHub Pages site.
+            <br><br>
+            Perhaps the URL was slightly misspelled, or the content has been moved to a new galaxy.
+        </p>
+
+        <!-- Navigation Back to Home -->
+        <a href="/" class="inline-block px-8 py-3 bg-indigo-600 text-white font-bold rounded-lg tracking-wider hover:bg-indigo-700 transition duration-300 shadow-lg mt-4">
+            Take Me Back Home
+        </a>
     </div>
-    
-    <p>📧 Contact: <strong>25ds1000054@ds.study.iitm.ac.in</strong></p>
-    <a href="/">← Go Back Home</a>
-  </div>
+
+    <!-- Footer / Email Requirement -->
+    <footer class="mt-12 text-center">
+        <p class="text-sm text-slate-400">
+            If you believe this is an error, please reach out to the site administrator:
+            <br>
+            <a href="mailto:25ds1000054@ds.study.iitm.ac.in" class="text-yellow-400 hover:text-yellow-500 font-medium">
+                25ds1000054@ds.study.iitm.ac.in
+            </a>
+        </p>
+    </footer>
+
 </body>
 </html>

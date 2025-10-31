@@ -1,68 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome to My Site</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: white;
-    }
-    .container {
-      text-align: center;
-      padding: 40px;
-      background: rgba(255, 255, 255, 0.1);
-      border-radius: 20px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-    }
-    h1 {
-      font-size: 3em;
-      margin-bottom: 20px;
-      animation: fadeIn 1s ease-in;
-    }
-    p {
-      font-size: 1.2em;
-      margin: 15px 0;
-    }
-    a {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 30px;
-      background: white;
-      color: #667eea;
-      text-decoration: none;
-      border-radius: 25px;
-      font-weight: bold;
-      transition: transform 0.3s ease;
-    }
-    a:hover {
-      transform: scale(1.05);
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+    </style>
 </head>
-<body>
-  <div class="container">
-    <h1>🌟 Welcome to My Site</h1>
-    <p>This is a demonstration of GitHub Pages with custom 404 error handling.</p>
-    <p>📧 Contact: <strong>25ds1000054@ds.study.iitm.ac.in</strong></p>
-    <a href="/nonexistent-page">🔍 Test 404 Page</a>
-  </div>
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Main Card Container -->
+    <div class="bg-white shadow-xl rounded-xl p-8 max-w-lg w-full text-center border-t-4 border-indigo-500">
+        <div class="text-5xl mb-4 text-indigo-600">
+            👋
+        </div>
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-4">
+            Welcome to the GitHub Pages Site!
+        </h1>
+        <p class="text-gray-600 mb-6">
+            This is the main landing page (`index.html`). This site is served directly from your GitHub repository using GitHub Pages.
+        </p>
+
+        <a href="./non-existent-page.html" class="inline-block px-6 py-2 bg-pink-500 text-white font-semibold rounded-full hover:bg-pink-600 transition duration-300 shadow-md hover:shadow-lg">
+            Test the 404 Page
+        </a>
+    </div>
+
+    <!-- Footer / Email Requirement -->
+    <footer class="mt-8 text-center">
+        <p class="text-sm text-gray-500">
+            For support or inquiries, please contact:
+            <br>
+            <a href="mailto:25ds1000054@ds.study.iitm.ac.in" class="text-indigo-600 hover:text-indigo-800 font-medium">
+                25ds1000054@ds.study.iitm.ac.in
+            </a>
+        </p>
+    </footer>
+
 </body>
 </html>
